@@ -1,2 +1,4 @@
 /target
 .env
+run-dev-node.sh
+run-sepolia-node.sh
